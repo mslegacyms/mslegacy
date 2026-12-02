@@ -1,0 +1,11 @@
+import React from "react";
+const base = { width: 18, height: 18, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.8, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, "aria-hidden": true };
+export const IconPin = () => <svg {...base}><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11Z" /><circle cx="12" cy="10" r="2.5" /></svg>;
+export const IconScale = () => <svg {...base}><path d="M12 4v16M6 20h12M5 8h14M5 8l-3 6a3 3 0 0 0 6 0L5 8Zm14 0-3 6a3 3 0 0 0 6 0l-3-6Z" /></svg>;
+export const IconChat = () => <svg {...base}><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5Z" /></svg>;
+export const IconMail = () => <svg {...base}><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>;
+export const IconFile = () => <svg {...base}><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z" /><path d="M14 3v5h5" /></svg>;
+export const IconCheck = () => <svg {...base}><path d="m5 12.5 4.5 4.5L19 7.5" /></svg>;
+export const IconDash = () => <svg {...base}><path d="M6 12h12" /></svg>;
+export const IconAlert = () => <svg {...base}><path d="M12 4 2.5 20h19L12 4Z" /><path d="M12 10v4M12 17.2v.3" /></svg>;
+export const IconSearch = () => <svg {...base}><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>;

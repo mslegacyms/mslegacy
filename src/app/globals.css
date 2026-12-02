@@ -162,3 +162,35 @@ h4, h5, h6, label, button, form, input, select, textarea {
 .border-gold-glow {
   box-shadow: 0 0 8px 0 rgba(139, 110, 58, 0.15);
 }
+
+/* ── Property Decision Desk (scoped; does not affect other pages) ───────────── */
+.dd {
+  --dd-green: #10291f;
+  --dd-green-soft: #1d3d30;
+  --dd-gold: #8b6e3a;
+  --dd-gold-ink: #6b5222; /* gold dark enough for small text on cream (AA) */
+  --dd-gold-pale: #e9dfc8;
+  --dd-cream: #f8f5ef;
+  --dd-paper: #fffdf8;
+  --dd-line: #ded4bf;
+  --dd-ink: #1f2a24;
+  --dd-muted: #4f5b54;
+  background: var(--dd-cream);
+  color: var(--dd-ink);
+  font-family: var(--dd-font-body), system-ui, sans-serif;
+}
+.dd .font-sans, .dd p, .dd input, .dd select, .dd textarea, .dd button { font-family: var(--dd-font-body), system-ui, sans-serif; }
+.dd .font-serif { font-family: var(--font-display), Georgia, serif; }
+.dd h1, .dd h2, .dd h3, .dd .dd-display { font-family: var(--font-display), Georgia, serif; letter-spacing: -0.01em; }
+.dd a:focus-visible, .dd button:focus-visible, .dd input:focus-visible, .dd select:focus-visible, .dd summary:focus-visible {
+  outline: 3px solid var(--dd-gold); outline-offset: 2px; border-radius: 4px;
+}
+.dd-rule { background-image: linear-gradient(90deg, var(--dd-gold) 0 56px, var(--dd-line) 56px); height: 1px; }
+.dd-ledger { background-image: repeating-linear-gradient(180deg, transparent 0 39px, rgba(139,110,58,.14) 39px 40px); }
+.dd-strip { scroll-snap-type: x mandatory; scrollbar-width: thin; }
+.dd-strip > * { scroll-snap-align: start; }
+@media (prefers-reduced-motion: reduce) { .dd * { transition: none !important; scroll-behavior: auto !important; } }
+/* The shared enquiry form uses 10px slate-400 labels; inside the desk they are raised to AA contrast and 12px without touching the form on other pages. */
+.dd #enquire [class*="text-slate-400"] { color: var(--dd-muted); }
+.dd #enquire [class*="text-[10px]"] { font-size: 0.75rem; }
+.dd #enquire [class*="text-[#8A704C]"], .dd #enquire [class*="text-[#8b6e3a]"] { color: var(--dd-gold-ink); }

@@ -67,6 +67,7 @@ export const ProjectEnquiryForm = ({ projectId, projectName, developerId, initia
         interestType: formData.interestType,
         message: `${formData.message} | Buyer Type: ${formData.buyerType} | Budget: ${formData.budgetRange} | Location: ${formData.cityCountry} | Site Visit: ${formData.needSiteVisit} | Due Diligence: ${formData.needDueDiligence} | Loan: ${formData.needLoanGuidance} | NRI: ${formData.needNriSupport}`,
         projectId,
+        projectName,
         developerId,
         projectIds,
         cityCountry: formData.cityCountry,
